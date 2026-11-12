@@ -52,6 +52,9 @@ Plugins/**/Binaries/*
 # Builds
 Build/*
 
+# Packaged Android builds (keep local installers out of source control)
+/AndroidBuild/
+
 # Whitelist PakBlacklist-<BuildConfiguration>.txt files
 !Build/*/
 Build/*/**
